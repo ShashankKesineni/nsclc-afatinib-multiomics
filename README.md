@@ -48,8 +48,8 @@ Tested with **Python 3.13.18** on Linux (`x86_64`).
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/ShashankKesineni/nsclc-afatinib-multiomics.git
+cd nsclc-afatinib-multiomics
 
 # 2. Create a virtual environment and install dependencies
 python3 -m venv .venv
